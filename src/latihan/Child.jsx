@@ -1,11 +1,10 @@
 import React, { useState } from "react";
-import GrandChild from "./GrandChild";
 
 // Component Child
-function Child() {
+function Child(props) {
     return (
-        <div className="p-10 bg-blue-200">
-            <GrandChild />
+        <div>
+            <p>Nilai count dari Parent: {props.count}</p>
         </div>
     );
 }
